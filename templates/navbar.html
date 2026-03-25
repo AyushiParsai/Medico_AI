@@ -1,0 +1,35 @@
+<!-- navbar.html -->
+<nav class="navbar">
+  <ul>
+    <li><a href="{{ url_for('home') }}">Home</a></li>
+    <li><a href="{{ url_for('chatbot') }}">AI Chatbot</a></li>
+    <li><a href="{{ url_for('whyus') }}">Why Us</a></li>
+    <li><a href="{{ url_for('appointment') }}">Book Appointment</a></li>
+    <li><a href="{{ url_for('logout') }}">Logout</a></li>
+  </ul>
+</nav>
+
+<style>
+  .navbar {
+    background-color: #0b5394;
+    padding: 15px;
+    text-align: center;
+  }
+  .navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  .navbar li {
+    display: inline;
+    margin: 0 20px;
+  }
+  .navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .navbar a:hover {
+    text-decoration: underline;
+  }
+</style>

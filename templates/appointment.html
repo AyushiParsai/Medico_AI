@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment - MEDICOAI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='appoint.css') }}">
+</head>
+<body>
+  <section class="appointment-section">
+    <h2>Book Your Appointment 🩺</h2>
+    <p>Schedule a consultation with our AI-assisted doctors.</p>
+
+    <form method="POST" action="/appointment" class="appointment-form">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="doctor">Select Doctor:</label>
+      <select id="doctor" name="doctor" required>
+        <option value="">-- Choose a Doctor --</option>
+        <option>Dr. Priya Mehta — Cardiologist</option>
+        <option>Dr. Ankit Sharma — Neurologist</option>
+        <option>Dr. Neha Verma — General Physician</option>
+        <option>Dr. Rahul Kapoor — Orthopedic</option>
+      </select>
+
+      <label for="date">Appointment Date:</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="time">Preferred Time:</label>
+      <input type="time" id="time" name="time" required>
+
+      <label for="reason">Reason for Visit:</label>
+      <textarea id="reason" name="reason" rows="3" placeholder="Describe your symptoms or reason for consultation..."></textarea>
+
+      <button type="submit" class="btn">Book Appointment</button>
+    </form>
+  </section>
+</body>
+</html>

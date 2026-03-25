@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Choose Us - MEDICO AI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background-color: #f5f8ff;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 60px auto;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #0b5394;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #444;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 40px;
+    }
+
+    .feature-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 280px;
+      padding: 25px;
+      margin: 15px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: scale(1.05);
+    }
+
+    .feature-card h3 {
+      color: #0b5394;
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Why Choose MEDICO-AI?</h1>
+    <p>We combine AI-driven intelligence with human empathy to make healthcare simpler, faster, and more accessible for everyone.</p>
+
+    <div class="features">
+      <div class="feature-card">
+        <h3>Smart Diagnosis</h3>
+        <p>Our chatbot uses AI algorithms to help identify symptoms and suggest possible causes.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Appointment Booking</h3>
+        <p>Instantly schedule appointments with your preferred healthcare providers.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Personalized Care</h3>
+        <p>Get treatment recommendations tailored specifically for you.</p>
+      </div>
+      <div class="feature-card">
+        <h3>24/7 Assistance</h3>
+        <p>Our AI is available round the clock to answer your healthcare questions.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Trusted Professionals</h3>
+        <p>Connect only with verified doctors and medical experts.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

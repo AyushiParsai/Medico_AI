@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | MedCare Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <h1 class="brand">💙 MedCare Portal</h1>
+            <h2>Create Your Account</h2>
+            <p class="subtitle">Join our healthcare community today</p>
+
+            {% with messages = get_flashed_messages() %}
+              {% for message in messages %}
+                <p class="msg">{{ message }}</p>
+              {% endfor %}
+            {% endwith %}
+
+            <form method="POST">
+                <div class="input-group">
+                    <input type="text" name="username" placeholder="Choose Username" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" name="password" placeholder="Choose Password" required>
+                </div>
+                <button type="submit" class="btn-login">Register</button>
+            </form>
+
+            <p class="register-link">Already have an account? 
+                <a href="{{ url_for('login') }}">Login here</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

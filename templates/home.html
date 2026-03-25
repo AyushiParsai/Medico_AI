@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEDICO-AI — Smarter, Safer Healthcare</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/8e5f21c3f4.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+</head>
+<body>
+
+  <!-- 🔹 Top Banner -->
+  <div class="top-banner">
+    <p>💡 Empowering healthcare with Artificial Intelligence for every community.</p>
+    <div class="banner-buttons">
+      <a href="#contact" class="banner-btn">Contact Support</a>
+       <a href="{{ url_for('appointment') }}">Book Appointment</a>
+
+      <!-- 🔸 Added Chatbot Button -->
+    </div>
+  </div>
+
+  <!-- 🔹 Navbar -->
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="logo">MEDICO<span>AI</span></div>
+      <nav class="nav-links" id="navMenu">
+        <a href="#home" class="active">Home</a>
+        <a href="{{ url_for('chatbot') }}">AI Chatbot</a>
+        <a href="{{ url_for('predict') }}">predict</a>
+        <a href="{{ url_for('whyus') }}">Why Us</a>
+        <a href="#impact">Impact</a>
+        <a href="#contact">Contact</a>
+        <a href="{{ url_for('logout') }}" class="logout-btn">Logout</a>
+      </nav>
+      <div class="nav-icons">
+        <button id="darkModeToggle" title="Toggle Dark Mode">🌙</button>
+        <button id="menuToggle" class="menu-toggle"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 🔹 Hero Section -->
+  <section id="home" class="hero enhanced">
+    <div class="hero-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-text fade-in">
+        <h1>Welcome, {{ username }} 👋</h1>
+        <h2>Your AI-powered health companion for a safer tomorrow</h2>
+        <p>Predict diseases early, monitor water quality, and connect with trusted doctors — all in one place.</p>
+        <div class="hero-buttons">
+          <a href="#services" class="cta-btn glow-btn">Explore Features</a>
+          <a href="#whyus" class="cta-btn secondary-btn">Why MEDICO-AI?</a>
+        </div>
+      </div>
+      <div class="hero-graphic slide-up">
+        <img src="https://cdn-icons-png.flaticon.com/512/2936/2936695.png" alt="AI Health" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Why Choose Us -->
+  <section id="whyus" class="whyus">
+    <h2>Why Choose MEDICO-AI?</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <i class="fas fa-brain"></i>
+        <h3>AI-driven Diagnosis</h3>
+        <p>Our smart AI models analyze symptoms to offer early predictions with 90%+ accuracy.</p>
+      </div>
+      <div class="why-card">
+        <i class="fas fa-tint"></i>
+        <h3>Smart Water Safety</h3>
+        <p>We monitor water quality in real time to ensure communities have access to clean water.</p>
+      </div>
+      <div class="why-card">
+        <i class="fas fa-user-md"></i>
+        <h3>Expert Consultation</h3>
+        <p>Instantly connect with certified healthcare professionals across multiple specialties.</p>
+      </div>
+      <div class="why-card">
+        <i class="fas fa-globe-asia"></i>
+        <h3>Community Focused</h3>
+        <p>Empowering rural and urban areas alike through data-driven awareness and support.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Impact Section -->
+  <section id="impact" class="impact">
+    <h2>Our Impact in Numbers</h2>
+    <div class="impact-stats">
+      <div class="stat-item">
+        <h3>500+</h3>
+        <p>Communities Reached</p>
+      </div>
+      <div class="stat-item">
+        <h3>10K+</h3>
+        <p>AI Diagnoses Done</p>
+      </div>
+      <div class="stat-item">
+        <h3>97%</h3>
+        <p>Water Safety Accuracy</p>
+      </div>
+      <div class="stat-item">
+        <h3>1.2K+</h3>
+        <p>Virtual Consults</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Services Section -->
+  <section id="services" class="services">
+    <h2>Our Healthcare Services</h2>
+    <div class="service-cards">
+      <div class="card hover-rise">
+        <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=500&q=80" alt="AI Diagnosis">
+        <h3>AI Diagnosis</h3>
+        <p>Detect health issues early with our advanced AI-powered prediction systems.</p>
+      </div>
+      <div class="card hover-rise">
+        <img src="https://images.unsplash.com/photo-1576765607924-b3f56f116af1?auto=format&fit=crop&w=500&q=80" alt="Water Quality Monitoring">
+        <h3>Water Quality Monitoring</h3>
+        <p>Real-time water quality tracking and early alerting to prevent diseases.</p>
+      </div>
+      <div class="card hover-rise">
+        <img src="https://images.unsplash.com/photo-1588776814546-8cb00e2a7c94?auto=format&fit=crop&w=500&q=80" alt="Telemedicine">
+        <h3>Virtual Consultations</h3>
+        <p>Connect with doctors anytime, anywhere, through our secure portal.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Get in Touch</h2>
+    <p>Have questions or feedback? Reach out to our AI Health Team anytime.</p>
+    <div class="contact-info">
+      <p><i class="fas fa-envelope"></i> info@medicoai.com</p>
+      <p><i class="fas fa-phone-alt"></i> +91 99999 88888</p>
+      <p><i class="fas fa-map-marker-alt"></i> Bengaluru, India</p>
+    </div>
+    <a href="mailto:info@medicoai.com" class="cta-btn glow-btn">📩 Email Us</a>
+  </section>
+
+  <!-- 🔹 Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>MEDICO-AI</h3>
+        <p>Revolutionizing healthcare through AI innovation, community awareness, and preventive insights.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Get the latest healthcare insights & AI updates.</p>
+        <form class="newsletter">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2025 MEDICO-AI | Designed with ❤️ by the MEDICO-AI UI Team</p>
+  </footer>
+
+  <!-- 🔹 Scripts -->
+  <script>
+    // Dark mode toggle
+    const toggle = document.getElementById('darkModeToggle');
+    toggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      toggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    });
+
+    // Navbar toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('open');
+    });
+  </script>
+  
+</body>
+</html>
