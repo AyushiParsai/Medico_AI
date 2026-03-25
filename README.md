@@ -1,8 +1,8 @@
-# 🏥 Medico_AI – Smart Community health Monitoring for Water-Borne Diseases for Rural Areas
+#  Medico_AI – Smart Community health Monitoring for Water-Borne Diseases for Rural Areas
 
  An AI-powered healthcare web application that provides disease prediction, medical guidance, and appointment management using Machine Learning and Flask.
 
-## 📌 Introduction
+##  Introduction
 
 The rapid advancement of Artificial Intelligence (AI) in healthcare has significantly improved the way medical assistance is delivered. However, access to immediate and reliable preliminary healthcare guidance remains a challenge for many individuals.
 
@@ -21,7 +21,7 @@ While Medico_AI is not a substitute for professional medical advice, it serves a
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 **AI Chatbot** – Interactive assistant for health queries
 **Disease Prediction System** – ML-based prediction using symptoms
@@ -30,9 +30,9 @@ While Medico_AI is not a substitute for professional medical advice, it serves a
 **Data-Driven Insights** – Based on trained datasets
 **User-Friendly Interface** – Clean and responsive UI
 
----
 
-## 🏗️ System Architecture
+
+##  System Architecture
 
 The system follows a modular architecture:
 
@@ -44,7 +44,7 @@ The system follows a modular architecture:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category         | Technology Used    |
 | ---------------- | ------------------ |
